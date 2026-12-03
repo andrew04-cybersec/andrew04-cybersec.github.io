@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Andrew Gruenewald | Computer Science (Cybersecurity), UMBC</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;line-height:1.6;color:#1c2430;background:#fff}
+main{max-width:760px;margin:0 auto;padding:32px 20px}
+h1{margin-bottom:0}h2{margin-top:40px;border-bottom:2px solid #d7dee8;padding-bottom:4px}h3{margin-bottom:0}
+a{color:#0b5cad}.tools{color:#556274;margin-top:0;font-size:.95em}
+nav a{margin-right:16px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Andrew Gruenewald</h1>
+<p>Computer Science (Cybersecurity) at the University of Maryland, Baltimore County (UMBC). Interested in reverse engineering, Linux internals, and software engineering.</p>
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<p>I am a Computer Science student at UMBC on the cybersecurity track, expecting to graduate in May 2027. Alongside school, I work in software engineering.</p>
+<p>My recent projects look at how Linux programs behave at the system call and kernel level, and how well tools can detect that behavior. I like to measure what a tool misses as well as what it catches. The work I want to do combines software engineering with security.</p>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<h3>Linux Syscall Tracer</h3>
+<p class="tools">C, ptrace, x86-64 Linux</p>
+<p>A small tool that runs a program and reports each request it makes to the operating system, such as opening files or launching other programs. This helps an analyst see what an unknown program does without its source code. I built it with one teammate, splitting the work evenly. It won Best Digital Forensics Hack, sponsored by Cipher Tech Solutions, at Technica 2026.</p>
+<p><a href="https://github.com/andrew04-cybersec/Linux-Syscall-Tracer">Code and writeup</a></p>
+
+<h3>eBPF Endpoint Detection Engine</h3>
+<p class="tools">C, eBPF, libbpf, Python, MITRE ATT&amp;CK</p>
+<p>A research prototype that watches process, file, network, and privilege activity on Linux and raises alerts with ten behavioral detectors. I built and evaluated it. It detected 18 of 18 ordinary attack scenarios, 0 of 10 deliberate evasions, and 2 of 8 scenarios drafted from threat models. It also raised 466 false alerts over three one-hour developer workloads. It is not production software.</p>
+<p><a href="https://github.com/andrew04-cybersec/eBPF-Endpoint-Detection-Engine">Code and research paper</a></p>
+
+</section>
+
+<section id="resume">
+<h2>Resume</h2>
+<h3>Education</h3>
+<p>B.S. in Computer Science, Cybersecurity, UMBC. Expected May 2027.<br>CompTIA Network+ (October 2026).</p>
+<h3>Experience</h3>
+<p><strong>Lead Software Engineer, Orion LLC</strong> (January 2025 to present)<br><strong>Founder and Lead Engineer, ForgeHub LLC</strong> (December 2025 to present)</p>
+<h3>Skills</h3>
+<p>C, Python, Linux, eBPF, libbpf, ptrace</p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:astried1@umbc.edu">astried1@umbc.edu</a><br>
+<a href="https://github.com/andrew04-cybersec">GitHub</a> &middot; <a href="https://www.linkedin.com/in/andrew-gruenewald">LinkedIn</a></p>
+</section>
+</main>
+</body>
+</html>
